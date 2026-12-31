@@ -46,3 +46,21 @@ exposed secret as compromised.
 - Maintainers: enable GitHub secret scanning and push protection for this
   repository (Settings → Code security), and review Dependabot/secret-scanning
   alerts promptly.
+
+## Known dependency advisories
+
+Dependabot alerts are reviewed and safe patch updates applied. The
+following remain open deliberately; do not "fix" them with a blind bump:
+
+- **openssl 0.10.78** (Linux/Android, via native-tls): 0.10.79+ needs
+  Rust 1.80, while the project builds on Rust 1.75. The advisories fixed
+  in 0.10.79 concern APIs neither native-tls nor FiliDesk calls
+  (`X509Ref::ocsp_responders`, AES key-wrap-with-padding). Revisit when
+  the Rust toolchain moves to 1.80+.
+- **libgit2-sys 0.14 / git2 0.16**: only a build-time dependency of
+  shadow-rs (build metadata), not shipped in or reachable from the
+  running app. Updating needs a shadow-rs major bump.
+- **users 0.11**: no fixed release exists. Used on Unix only to resolve
+  the current uid/username; no untrusted input reaches it.
+- Several unmaintained transitive crates (low severity) remain until
+  their parent dependencies move; they are tracked via Dependabot.
