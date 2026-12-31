@@ -1,0 +1,40 @@
+pkgname=filidesk
+pkgver=1.5.6
+pkgrel=0
+epoch=
+pkgdesc=""
+arch=('x86_64')
+url=""
+license=('AGPL-3.0')
+groups=()
+depends=('gtk3' 'xdotool' 'libxcb' 'libxfixes' 'alsa-lib' 'libva' 'libappindicator-gtk3' 'gst-plugins-base' 'gst-plugin-pipewire')
+makedepends=()
+checkdepends=()
+optdepends=('libdrm: DRM screen capture' 'libglvnd: DRM screen capture')
+provides=()
+conflicts=()
+replaces=()
+backup=()
+options=()
+install=pacman_install
+changelog=
+noextract=()
+md5sums=() #generate with 'makepkg -g'
+
+package() {
+  if [[ ${FLUTTER} ]]; then
+	  mkdir -p "${pkgdir}/usr/share/filidesk" && cp -r ${HBB}/flutter/build/linux/x64/release/bundle/* -t "${pkgdir}/usr/share/filidesk"
+	  so=$(find "${DRMTAP_PREBUILT_DIR:-${HBB}/third_party/libdrmtap/build-pkg}" -maxdepth 1 -type f -name 'libdrmtap.so.0.*' 2>/dev/null || true)
+	  if [[ -n "$so" ]]; then
+	    install -Dm 755 "$so" -t "${pkgdir}/usr/lib/filidesk"
+	    ln -s "$(basename "$so")" "${pkgdir}/usr/lib/filidesk/libdrmtap.so.0"
+	  fi
+  fi
+  mkdir -p "${pkgdir}/usr/bin"
+  pushd ${pkgdir} && ln -s /usr/share/filidesk/filidesk usr/bin/filidesk && popd
+  install -Dm 644 $HBB/res/filidesk.service -t "${pkgdir}/usr/share/filidesk/files"
+  install -Dm 644 $HBB/res/filidesk.desktop -t "${pkgdir}/usr/share/filidesk/files"
+  install -Dm 644 $HBB/res/filidesk-link.desktop -t "${pkgdir}/usr/share/filidesk/files"
+  install -Dm 644 $HBB/res/128x128@2x.png "${pkgdir}/usr/share/icons/hicolor/256x256/apps/filidesk.png"
+  install -Dm 644 $HBB/res/scalable.svg "${pkgdir}/usr/share/icons/hicolor/scalable/apps/filidesk.svg"
+}

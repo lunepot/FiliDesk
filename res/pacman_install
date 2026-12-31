@@ -1,0 +1,47 @@
+# arg 1:  the new package version
+#pre_install() {
+#}
+
+# arg 1:  the new package version
+post_install() {
+	# do something here
+	cp /usr/share/filidesk/files/filidesk.service /etc/systemd/system/filidesk.service
+	cp /usr/share/filidesk/files/filidesk.desktop /usr/share/applications/
+	cp /usr/share/filidesk/files/filidesk-link.desktop /usr/share/applications/
+	systemctl daemon-reload
+	systemctl enable filidesk
+	systemctl start filidesk
+	update-desktop-database
+}
+
+# arg 1:  the new package version
+# arg 2:  the old package version
+pre_upgrade() {
+    systemctl stop filidesk || true
+}
+
+# arg 1:  the new package version
+# arg 2:  the old package version
+post_upgrade() {
+	cp /usr/share/filidesk/files/filidesk.service /etc/systemd/system/filidesk.service
+	cp /usr/share/filidesk/files/filidesk.desktop /usr/share/applications/
+	cp /usr/share/filidesk/files/filidesk-link.desktop /usr/share/applications/
+	systemctl daemon-reload
+	systemctl enable filidesk
+	systemctl start filidesk
+	update-desktop-database
+}
+
+# arg 1:  the old package version
+pre_remove() {
+	systemctl stop filidesk || true
+	systemctl disable filidesk || true
+	rm /etc/systemd/system/filidesk.service || true
+}
+
+# arg 1:  the old package version
+post_remove() {
+	rm /usr/share/applications/filidesk.desktop || true
+	rm /usr/share/applications/filidesk-link.desktop || true
+	update-desktop-database
+}

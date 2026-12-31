@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <!-- FiliDesk mark: two cables ("fili") leaving a spine; the top one ends
+       in a coral node, the remote machine. Hand-drawn geometry, 1024 grid,
+       stroke 118. Colours: ink #14213D, coral #FF5A3C, paper #F7F4EE-#E9E4D8. -->
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F7F4EE"/>
+      <stop offset="1" stop-color="#E9E4D8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#paper)"/>
+  <g fill="#14213D">
+    <rect x="272" y="252" width="118" height="520" rx="59"/>
+    <rect x="272" y="252" width="360" height="118" rx="59"/>
+    <rect x="272" y="453" width="252" height="118" rx="59"/>
+    <circle cx="612" cy="512" r="44"/>
+  </g>
+  <circle cx="720" cy="311" r="59" fill="#FF5A3C"/>
+</svg>

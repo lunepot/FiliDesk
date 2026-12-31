@@ -1,0 +1,11 @@
+[Desktop Entry]
+Name=FiliDesk
+NoDisplay=true
+MimeType=x-scheme-handler/filidesk;
+TryExec=filidesk
+Exec=filidesk %u
+Icon=filidesk
+Terminal=false
+Type=Application
+StartupNotify=false
+StartupWMClass=filidesk

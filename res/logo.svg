@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <!-- FiliDesk mark: two cables ("fili") leaving a spine; the top one ends
+       in a node, the remote machine. Frosted glass over deep system blue. -->
+  <defs>
+    <linearGradient id="field" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2E8CFF"/>
+      <stop offset="1" stop-color="#0038B8"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#D6E8FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#field)"/>
+  <g fill="url(#glass)">
+    <rect x="296" y="248" width="124" height="528" rx="62"/>
+    <rect x="296" y="248" width="340" height="124" rx="62"/>
+    <rect x="296" y="450" width="260" height="124" rx="62"/>
+    <circle cx="632" cy="512" r="46"/>
+    <circle cx="736" cy="310" r="62"/>
+  </g>
+</svg>

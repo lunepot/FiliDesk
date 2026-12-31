@@ -1,0 +1,11 @@
+Applicazione open source per desktop remoto, l'alternativa open source a TeamViewer.
+Codice sorgente: https://github.com/lunepot/FiliDesk
+Documentazione: https://github.com/lunepot/FiliDesk/releases/docs/it/client/android/
+
+Per consentire a un dispositivo remoto di controllare il tuo Android tramite mouse o tocco, devi permettere a FiliDesk di utilizzare il servizio "Accessibilità". FiliDesk utilizza l'API AccessibilityService per implementare il controllo remoto su Android.
+
+Oltre al controllo remoto, puoi anche trasferire facilmente file tra dispositivi Android e PC con FiliDesk.
+
+Hai il controllo totale dei tuoi dati, senza preoccupazioni per la sicurezza. Puoi usare il nostro server rendezvous/relay, optare per l'hosting autonomo, o scrivere il tuo server rendezvous/relay. Il server auto-ospitato è gratuito e open source: https://github.com/lunepot/FiliDesk/blob/main/docs/PRIVACY.md
+
+Scarica e installa la versione per desktop da: https://github.com/lunepot/FiliDesk/releases — potrai quindi accedere e controllare il tuo computer dal cellulare, o controllare il tuo cellulare dal computer.

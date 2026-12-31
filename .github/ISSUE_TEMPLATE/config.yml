@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Troubleshooting
+    url: https://github.com/lunepot/FiliDesk/blob/main/docs/TROUBLESHOOTING.md
+    about: Common setup and connection problems (permissions, X11/Wayland, UAC) and how to fix them.
+  - name: Security vulnerability
+    url: https://github.com/lunepot/FiliDesk/security/advisories/new
+    about: Report security issues privately instead of opening a public issue.

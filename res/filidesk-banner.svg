@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 160">
+  <g transform="translate(16 16) scale(0.125)">
+    <rect width="1024" height="1024" rx="228" fill="#0047C7"/>
+    <g fill="#FFFFFF">
+      <rect x="296" y="248" width="124" height="528" rx="62"/>
+      <rect x="296" y="248" width="340" height="124" rx="62"/>
+      <rect x="296" y="450" width="260" height="124" rx="62"/>
+      <circle cx="632" cy="512" r="46"/>
+      <circle cx="736" cy="310" r="62"/>
+    </g>
+  </g>
+  <text x="168" y="102" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', sans-serif"
+        font-size="64" font-weight="600" letter-spacing="-1.5" fill="#1D1D1F">FiliDesk</text>
+</svg>
