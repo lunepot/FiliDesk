@@ -17,7 +17,11 @@ g_indent_unit = "\t"
 g_version = ""
 g_build_date = datetime.datetime.now().strftime("%Y-%m-%d %H:%M")
 
-# Replace the following links with your own in the custom arp properties.
+# Add/Remove Programs properties generated here. The support links
+# (ARPCONTACT, ARPHELPLINK, ARPREADME, ARPURLINFOABOUT,
+# ARPURLUPDATEINFO) are defined once, statically, in
+# Package/Fragments/AddRemoveProperties.wxs; defining them here too
+# makes WiX fail with duplicate Property symbols.
 # https://learn.microsoft.com/en-us/windows/win32/msi/property-reference
 g_arpsystemcomponent = {
     "Comments": {
@@ -25,18 +29,18 @@ g_arpsystemcomponent = {
         "t": "string",
         "v": "!(loc.AR_Comment)",
     },
-    "Contact": {
-        "msi": "ARPCONTACT",
-        "v": "https://github.com/lunepot/FiliDesk",
-    },
-    "HelpLink": {
-        "msi": "ARPHELPLINK",
-        "v": "https://github.com/rustdesk/rustdesk/issues/",
-    },
-    "ReadMe": {
-        "msi": "ARPREADME",
-        "v": "https://github.com/lunepot/FiliDesk",
-    },
+}
+
+# Properties already defined statically in the .wxs sources; a custom
+# ARP entry reusing one would duplicate the WiX symbol.
+g_static_msi_properties = {
+    "ARPCONTACT",
+    "ARPHELPLINK",
+    "ARPREADME",
+    "ARPURLINFOABOUT",
+    "ARPURLUPDATEINFO",
+    "ARPPRODUCTICON",
+    "ARPNOMODIFY",
 }
 
 def default_revision_version():
@@ -404,6 +408,21 @@ def gen_custom_ARPSYSTEMCOMPONENT(args, _dist_dir):
         for value in custom_arp.values()
     ):
         print("ARPSYSTEMCOMPONENT is not allowed; native MSI ARP registration must remain visible.")
+        return False
+
+    duplicated = sorted(
+        {
+            str(value.get("msi"))
+            for value in custom_arp.values()
+            if isinstance(value, dict)
+            and value.get("msi") in g_static_msi_properties
+        }
+    )
+    if duplicated:
+        print(
+            "Custom arp properties already defined in the .wxs sources: "
+            + ", ".join(duplicated)
+        )
         return False
 
     g_arpsystemcomponent.update(custom_arp)

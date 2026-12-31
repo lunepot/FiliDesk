@@ -40,7 +40,7 @@ the same lockfiles with release builds.
 | anstyle-parse | 0.2.4 | registry+https://github.com/rust-lang/crates.io-index |
 | anstyle-query | 1.1.0 | registry+https://github.com/rust-lang/crates.io-index |
 | anstyle-wincon | 3.0.3 | registry+https://github.com/rust-lang/crates.io-index |
-| anyhow | 1.0.98 | registry+https://github.com/rust-lang/crates.io-index |
+| anyhow | 1.0.103 | registry+https://github.com/rust-lang/crates.io-index |
 | arboard | 3.4.0 | git+https://github.com/rustdesk-org/arboard#08845a50fe0cc0495010fbbfab6573247d3a993f |
 | arc-swap | 1.7.1 | registry+https://github.com/rust-lang/crates.io-index |
 | arrayref | 0.3.9 | registry+https://github.com/rust-lang/crates.io-index |
@@ -179,7 +179,7 @@ the same lockfiles with release builds.
 | crc | 3.3.0 | registry+https://github.com/rust-lang/crates.io-index |
 | crc-catalog | 2.4.0 | registry+https://github.com/rust-lang/crates.io-index |
 | crc32fast | 1.4.2 | registry+https://github.com/rust-lang/crates.io-index |
-| crossbeam-channel | 0.5.13 | registry+https://github.com/rust-lang/crates.io-index |
+| crossbeam-channel | 0.5.15 | registry+https://github.com/rust-lang/crates.io-index |
 | crossbeam-deque | 0.8.5 | registry+https://github.com/rust-lang/crates.io-index |
 | crossbeam-epoch | 0.9.20 | registry+https://github.com/rust-lang/crates.io-index |
 | crossbeam-queue | 0.3.11 | registry+https://github.com/rust-lang/crates.io-index |
@@ -278,8 +278,8 @@ the same lockfiles with release builds.
 | field-offset | 0.3.6 | registry+https://github.com/rust-lang/crates.io-index |
 | filedescriptor | 0.8.2 | git+https://github.com/rustdesk-org/wezterm?branch=rustdesk/pty_based_0.8.1#a181db18cbd59fc797ad5f34a06569de3dfab927 |
 | filetime | 0.2.23 | registry+https://github.com/rust-lang/crates.io-index |
-| filidesk | 1.5.6 | path |
-| filidesk-portable-packer | 1.5.6 | path |
+| filidesk | 1.5.7 | path |
+| filidesk-portable-packer | 1.5.7 | path |
 | fixedbitset | 0.4.2 | registry+https://github.com/rust-lang/crates.io-index |
 | flate2 | 1.1.9 | registry+https://github.com/rust-lang/crates.io-index |
 | flexi_logger | 0.27.4 | registry+https://github.com/rust-lang/crates.io-index |
@@ -452,7 +452,7 @@ the same lockfiles with release builds.
 | md5 | 0.7.0 | registry+https://github.com/rust-lang/crates.io-index |
 | memalloc | 0.1.0 | registry+https://github.com/rust-lang/crates.io-index |
 | memchr | 2.7.4 | registry+https://github.com/rust-lang/crates.io-index |
-| memmap2 | 0.9.8 | registry+https://github.com/rust-lang/crates.io-index |
+| memmap2 | 0.9.11 | registry+https://github.com/rust-lang/crates.io-index |
 | memoffset | 0.6.5 | registry+https://github.com/rust-lang/crates.io-index |
 | memoffset | 0.7.1 | registry+https://github.com/rust-lang/crates.io-index |
 | memoffset | 0.9.1 | registry+https://github.com/rust-lang/crates.io-index |
@@ -630,8 +630,8 @@ the same lockfiles with release builds.
 | r-efi | 5.2.0 | registry+https://github.com/rust-lang/crates.io-index |
 | radium | 0.7.0 | registry+https://github.com/rust-lang/crates.io-index |
 | rand | 0.6.5 | registry+https://github.com/rust-lang/crates.io-index |
-| rand | 0.8.5 | registry+https://github.com/rust-lang/crates.io-index |
-| rand | 0.9.2 | registry+https://github.com/rust-lang/crates.io-index |
+| rand | 0.8.6 | registry+https://github.com/rust-lang/crates.io-index |
+| rand | 0.9.3 | registry+https://github.com/rust-lang/crates.io-index |
 | rand_chacha | 0.1.1 | registry+https://github.com/rust-lang/crates.io-index |
 | rand_chacha | 0.3.1 | registry+https://github.com/rust-lang/crates.io-index |
 | rand_chacha | 0.9.0 | registry+https://github.com/rust-lang/crates.io-index |
@@ -682,7 +682,7 @@ the same lockfiles with release builds.
 | rusticata-macros | 4.1.0 | registry+https://github.com/rust-lang/crates.io-index |
 | rustix | 0.37.27 | registry+https://github.com/rust-lang/crates.io-index |
 | rustix | 0.38.34 | registry+https://github.com/rust-lang/crates.io-index |
-| rustix | 1.1.2 | registry+https://github.com/rust-lang/crates.io-index |
+| rustix | 1.1.6 | registry+https://github.com/rust-lang/crates.io-index |
 | rustls | 0.23.46 | registry+https://github.com/rust-lang/crates.io-index |
 | rustls-native-certs | 0.8.1 | registry+https://github.com/rust-lang/crates.io-index |
 | rustls-pki-types | 1.15.1 | registry+https://github.com/rust-lang/crates.io-index |
@@ -852,7 +852,7 @@ the same lockfiles with release builds.
 | unicode-xid | 0.2.4 | registry+https://github.com/rust-lang/crates.io-index |
 | universal-hash | 0.5.1 | registry+https://github.com/rust-lang/crates.io-index |
 | untrusted | 0.9.0 | registry+https://github.com/rust-lang/crates.io-index |
-| url | 2.5.2 | registry+https://github.com/rust-lang/crates.io-index |
+| url | 2.5.9 | registry+https://github.com/rust-lang/crates.io-index |
 | urlencoding | 2.1.3 | registry+https://github.com/rust-lang/crates.io-index |
 | users | 0.11.0 | registry+https://github.com/rust-lang/crates.io-index |
 | utf16string | 0.2.0 | registry+https://github.com/rust-lang/crates.io-index |
