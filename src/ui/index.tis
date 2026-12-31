@@ -605,8 +605,8 @@ class MyIdMenu: Reactor.Component {
             <div>Fingerprint: " + handler.get_fingerprint() + " \
             <div .link .custom-event url='https://github.com/lunepot/FiliDesk/blob/main/docs/PRIVACY.md'>" + translate("Privacy Statement") + "</div> \
             <div .link .custom-event url='https://github.com/lunepot/FiliDesk'>" + translate("Website") + "</div> \
-	    <div style='background: #2c8cff; color: white; padding: 1em; margin-top: 1em;'>Copyright &copy; 2026 Purslane Tech Pte. Ltd.\
-            <br />" + handler.get_license() + " \
+	    <div style='background: #2c8cff; color: white; padding: 1em; margin-top: 1em;'>Copyright &copy; 2026 Purslane Tech Pte. Ltd. and FiliDesk contributors.\
+            <br />FiliDesk is a fork of RustDesk, licensed under AGPL-3.0 without warranty. See LICENCE and NOTICE in the source repository. \
             <p style='font-weight: bold'>" + translate("Slogan_tip") + "</p>\
             </div>\
         </div>", "", function(el) {

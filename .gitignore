@@ -3,7 +3,23 @@
 .vscode
 .idea
 .DS_Store
+# Secrets: never commit real values. Copy .env.example to .env locally.
 .env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+*.jks
+*.keytab
+*.mobileprovision
+id_rsa*
+id_ed25519*
+credentials.json
+service-account*.json
+.secrets/
 libsciter-gtk.so
 src/ui/inline.rs
 extractor

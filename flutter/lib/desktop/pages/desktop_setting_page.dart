@@ -2653,20 +2653,17 @@ class _AboutState extends State<_About> {
   @override
   Widget build(BuildContext context) {
     return futureBuilder(future: () async {
-      final license = await bind.mainGetLicense();
       final version = await bind.mainGetVersion();
       final buildDate = await bind.mainGetBuildDate();
       final fingerprint = await bind.mainGetFingerprint();
       final myId = await bind.mainGetMyId();
       return {
-        'license': license,
         'version': version,
         'buildDate': buildDate,
         'fingerprint': fingerprint,
         'myId': myId
       };
     }(), hasData: (data) {
-      final license = data['license'].toString();
       final version = data['version'].toString();
       final buildDate = data['buildDate'].toString();
       final fingerprint = data['fingerprint'].toString();
@@ -2705,6 +2702,22 @@ class _AboutState extends State<_About> {
                   ).marginSymmetric(vertical: 4.0)),
               InkWell(
                   onTap: () {
+                    launchUrlString('https://github.com/lunepot/FiliDesk/blob/main/LICENCE');
+                  },
+                  child: Text(
+                    'Licence (AGPL-3.0)',
+                    style: linkStyle,
+                  ).marginSymmetric(vertical: 4.0)),
+              InkWell(
+                  onTap: () {
+                    launchUrlString('https://github.com/lunepot/FiliDesk/blob/main/docs/TERMS.md');
+                  },
+                  child: Text(
+                    'Terms of Use',
+                    style: linkStyle,
+                  ).marginSymmetric(vertical: 4.0)),
+              InkWell(
+                  onTap: () {
                     launchUrlString('https://github.com/lunepot/FiliDesk');
                   },
                   child: Text(
@@ -2723,7 +2736,9 @@ class _AboutState extends State<_About> {
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
                           Text(
-                            'Copyright © ${DateTime.now().toString().substring(0, 4)} Purslane Tech Pte. Ltd.\n$license',
+                            'Copyright © ${DateTime.now().toString().substring(0, 4)} Purslane Tech Pte. Ltd. and FiliDesk contributors.\n'
+                            'FiliDesk is a fork of RustDesk, licensed under the GNU Affero General Public License v3.0 (AGPL-3.0), without warranty. '
+                            'See LICENCE and NOTICE in the source repository.',
                             style: const TextStyle(color: Colors.white),
                           ),
                           Text(

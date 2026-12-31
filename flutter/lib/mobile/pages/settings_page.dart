@@ -1122,6 +1122,20 @@ class _SettingsState extends State<SettingsPage> with WidgetsBindingObserver {
               onPressed: (context) =>
                   launchUrlString('https://github.com/lunepot/FiliDesk/blob/main/docs/PRIVACY.md'),
               leading: Icon(Icons.privacy_tip),
+            ),
+            SettingsTile(
+              title: Text('Licence (AGPL-3.0)'),
+              description: Text(
+                  'FiliDesk is a fork of RustDesk. Copyright © Purslane Tech Pte. Ltd. and FiliDesk contributors. No warranty.'),
+              onPressed: (context) =>
+                  launchUrlString('https://github.com/lunepot/FiliDesk/blob/main/LICENCE'),
+              leading: Icon(Icons.description),
+            ),
+            SettingsTile(
+              title: Text('Terms of Use'),
+              onPressed: (context) =>
+                  launchUrlString('https://github.com/lunepot/FiliDesk/blob/main/docs/TERMS.md'),
+              leading: Icon(Icons.gavel),
             )
           ],
         ),
@@ -1231,6 +1245,8 @@ void showAbout(OverlayDialogManager dialogManager) {
       title: Text(translate('About FiliDesk')),
       content: Wrap(direction: Axis.vertical, spacing: 12, children: [
         Text('Version: $version'),
+        Text(
+            'FiliDesk is a fork of RustDesk, licensed under AGPL-3.0 without warranty. Copyright © Purslane Tech Pte. Ltd. and FiliDesk contributors.'),
         InkWell(
             onTap: () async {
               const url = 'https://github.com/lunepot/FiliDesk';

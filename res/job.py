@@ -58,7 +58,12 @@ logging.basicConfig(
 BASE_URL = os.getenv("BASE_URL") or "http://localhost:5000"
 
 # The secret key for API authentication
-SECRET_KEY = os.getenv("SECRET_KEY") or "worldpeace2024"
+SECRET_KEY = os.getenv("SECRET_KEY")
+if not SECRET_KEY:
+    raise SystemExit(
+        "SECRET_KEY is not set. Provide it through the environment "
+        "(local .env or a GitHub Actions secret); never hard-code it."
+    )
 
 # The headers for API requests
 HEADERS = {"Authorization": f"Bearer {SECRET_KEY}"}

@@ -5,6 +5,8 @@ authors = ["FiliDesk"]
 edition = "2021"
 build= "build.rs"
 description = "FiliDesk Remote Desktop"
+license = "AGPL-3.0-only"
+repository = "https://github.com/lunepot/FiliDesk"
 default-run = "filidesk"
 rust-version = "1.75"
 
@@ -275,7 +277,7 @@ webrtc-sctp = { git = "https://github.com/rustdesk-org/webrtc", rev = "2ebecbb46
 fsevent = { git = "https://github.com/rustdesk-org/fsevent-rust", rev = "c491027a537da2b968aaaebf670ae533a4230c40" }
 
 [package.metadata.winres]
-LegalCopyright = "Copyright © 2026 Purslane Tech Pte. Ltd. All rights reserved."
+LegalCopyright = "Copyright © 2026 Purslane Tech Pte. Ltd. and FiliDesk contributors. Licensed under AGPL-3.0."
 ProductName = "FiliDesk"
 FileDescription = "FiliDesk Remote Desktop"
 OriginalFilename = "filidesk.exe"

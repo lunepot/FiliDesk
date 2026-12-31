@@ -6,7 +6,7 @@
 
 <p align="center">
   Remote desktop that stays out of the way.<br>
-  Connect with an ID and a one-time password — no account, no ceremony.
+  Connect with an ID and a one-time password — no account needed for basic peer-to-peer use.
 </p>
 
 <p align="center">
@@ -21,7 +21,7 @@ FiliDesk lets you see and control another computer or phone from wherever you
 are: help a family member, reach your workstation from a laptop, or administer
 a machine in another room. Every installation gets an ID; share it together
 with the one-time password shown on screen and the other side can connect.
-Nothing to register, nothing to install on a server first.
+For basic use there is nothing to register and no server to install first; optional account and address-book features use an API server (see Privacy).
 
 ## Features
 
@@ -46,8 +46,8 @@ Nothing to register, nothing to install on a server first.
 - **Self-hosting friendly** — point FiliDesk at your own rendezvous/relay
   server in Settings, or keep using the public infrastructure it ships with.
 - **MCP server (opt-in)** — let a local MCP client drive a remote machine
-  through FiliDesk, with your explicit approval for every connection and
-  control request. No network port is opened.
+  through FiliDesk, subject to the approval controls in the app. Only enable
+  it for MCP clients you trust.
 
 ## Platforms
 
@@ -76,13 +76,15 @@ recording, Linux X11/Wayland, Windows UAC), see
 
 ## Privacy and security
 
-Sessions are end-to-end encrypted; the rendezvous/relay infrastructure only
-helps the two peers find each other and, when a direct connection is not
-possible, relays encrypted traffic. FiliDesk ships configured for the public
-rendezvous servers of the upstream project, and you can replace them with
-your own server at any time. Details are in
-[docs/PRIVACY.md](docs/PRIVACY.md); to report a vulnerability, see
-[docs/SECURITY.md](docs/SECURITY.md).
+In a normal authenticated session, session content is encrypted between the
+two peers; the rendezvous/relay infrastructure helps the peers find each
+other and, when a direct connection is not possible, relays traffic while
+still seeing connection metadata. FiliDesk ships configured for the public
+rendezvous servers of the upstream project, and optional account/API
+features default to the upstream API endpoint unless you configure your
+own. Read [docs/PRIVACY.md](docs/PRIVACY.md) before deploying it, and
+[docs/TERMS.md](docs/TERMS.md) for lawful-use terms. To report a
+vulnerability, see [docs/SECURITY.md](docs/SECURITY.md).
 
 ## Building
 
@@ -122,7 +124,10 @@ Notes for contributors:
 - Bugs, questions, and feature requests:
   [GitHub Issues](https://github.com/lunepot/FiliDesk/issues)
 - Before opening a pull request, please read
-  [docs/CONTRIBUTING.md](docs/CONTRIBUTING.md).
+  [docs/CONTRIBUTING.md](docs/CONTRIBUTING.md). Never commit or paste secret
+  values: local values belong in a git-ignored `.env` (see `.env.example`),
+  CI values in GitHub Actions secrets. See
+  [docs/SECURITY.md](docs/SECURITY.md#handling-secrets-contributors-and-maintainers).
 
 ## Design
 
@@ -135,7 +140,10 @@ See [DESIGN.md](DESIGN.md).
 
 FiliDesk is a fork of [RustDesk](https://github.com/rustdesk/rustdesk) and is
 distributed under the same licence, the GNU Affero General Public License
-v3.0 (see [LICENCE](LICENCE)). Upstream copyright notices are preserved.
+v3.0 (see [LICENCE](LICENCE)), without warranty. Upstream copyright notices
+are preserved; attribution is in [NOTICE](NOTICE) and the locked dependency
+inventory in [THIRD-PARTY.md](THIRD-PARTY.md). Use only on devices you are
+authorised to access: see [docs/TERMS.md](docs/TERMS.md).
 The wire protocol is unchanged, so FiliDesk interoperates with existing
 peers and rendezvous/relay servers; what FiliDesk changes is the product
 identity, interface design, packaging, and release process.

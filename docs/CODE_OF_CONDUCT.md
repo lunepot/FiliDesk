@@ -60,8 +60,11 @@ representative at an online or offline event.
 ## Enforcement
 
 Instances of abusive, harassing, or otherwise unacceptable behavior may be
-reported to the community leaders responsible for enforcement at
-the project maintainers through [GitHub Issues](https://github.com/lunepot/FiliDesk/issues).
+reported to the project maintainers through
+[GitHub Issues](https://github.com/lunepot/FiliDesk/issues). For reports
+involving security vulnerabilities or secrets, use private vulnerability
+reporting instead (see [SECURITY.md](SECURITY.md)); never post secret values
+in a public issue.
 All complaints will be reviewed and investigated promptly and fairly.
 
 All community leaders are obligated to respect the privacy and security of the

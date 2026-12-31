@@ -1,0 +1,28 @@
+FiliDesk
+Copyright (c) 2026 Purslane Tech Pte. Ltd. and FiliDesk contributors.
+
+FiliDesk is a fork of RustDesk (https://github.com/rustdesk/rustdesk).
+Upstream copyright notices are preserved in the source tree. FiliDesk is
+distributed under the GNU Affero General Public License v3.0; see LICENCE.
+
+Principal upstream and third-party components include:
+
+- RustDesk and the hbb_common library (AGPL-3.0), including the rendezvous
+  and relay protocol implementation this client interoperates with.
+- Flutter and Dart (BSD-3-Clause) and the pub packages listed in
+  flutter/pubspec.lock, including flutter_rust_bridge, xterm.dart, and
+  google_fonts (web terminal font only).
+- The Rust crates listed in Cargo.lock.
+- Native codec and platform libraries obtained through vcpkg at build time
+  (see vcpkg.json), such as FFmpeg, Opus, and libvpx, under their own
+  licences.
+
+A generated inventory of the locked Rust and Dart dependencies, with exact
+versions and sources, is in THIRD-PARTY.md. Regenerate it after changing
+lockfiles with:
+
+    python3 tools/generate_third_party.py
+
+The inventory does not replace the licence texts shipped with each
+component; those remain authoritative. Release builds should also publish
+a software bill of materials (SBOM) generated in CI from the same lockfiles.

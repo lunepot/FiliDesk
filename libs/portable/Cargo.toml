@@ -3,6 +3,8 @@ name = "filidesk-portable-packer"
 version = "1.5.6"
 edition = "2021"
 description = "FiliDesk Remote Desktop"
+license = "AGPL-3.0-only"
+repository = "https://github.com/lunepot/FiliDesk"
 
 # See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
 
@@ -27,7 +29,7 @@ windows = { version = "0.61", features = [
 native-windows-gui = {version = "1.0", default-features = false, features = ["animation-timer", "image-decoder"]}
 
 [package.metadata.winres]
-LegalCopyright = "Copyright © 2026 Purslane Tech Pte. Ltd. All rights reserved."
+LegalCopyright = "Copyright © 2026 Purslane Tech Pte. Ltd. and FiliDesk contributors. Licensed under AGPL-3.0."
 ProductName = "FiliDesk"
 OriginalFilename = "filidesk.exe"
 FileDescription = "FiliDesk Remote Desktop"
