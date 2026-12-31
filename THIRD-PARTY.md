@@ -7,7 +7,7 @@ component remains under its own licence; see `NOTICE` and `LICENCE`.
 Regenerate after changing either lockfile, and publish an SBOM from
 the same lockfiles with release builds.
 
-## Rust crates (1018)
+## Rust crates (1042)
 
 | Name | Version | Source |
 | --- | --- | --- |
@@ -86,7 +86,7 @@ the same lockfiles with release builds.
 | bindgen | 0.72.1 | registry+https://github.com/rust-lang/crates.io-index |
 | bit_field | 0.10.2 | registry+https://github.com/rust-lang/crates.io-index |
 | bitflags | 1.3.2 | registry+https://github.com/rust-lang/crates.io-index |
-| bitflags | 2.9.1 | registry+https://github.com/rust-lang/crates.io-index |
+| bitflags | 2.9.2 | registry+https://github.com/rust-lang/crates.io-index |
 | bitmask-enum | 2.2.4 | registry+https://github.com/rust-lang/crates.io-index |
 | bitvec | 1.0.1 | registry+https://github.com/rust-lang/crates.io-index |
 | block | 0.1.6 | registry+https://github.com/rust-lang/crates.io-index |
@@ -295,7 +295,7 @@ the same lockfiles with release builds.
 | foreign-types-macros | 0.2.3 | registry+https://github.com/rust-lang/crates.io-index |
 | foreign-types-shared | 0.1.1 | registry+https://github.com/rust-lang/crates.io-index |
 | foreign-types-shared | 0.3.1 | registry+https://github.com/rust-lang/crates.io-index |
-| form_urlencoded | 1.2.1 | registry+https://github.com/rust-lang/crates.io-index |
+| form_urlencoded | 1.2.3 | registry+https://github.com/rust-lang/crates.io-index |
 | fruitbasket | 0.10.0 | registry+https://github.com/rust-lang/crates.io-index |
 | fsevent | 2.1.2 | git+https://github.com/rustdesk-org/fsevent-rust?rev=c491027a537da2b968aaaebf670ae533a4230c40#c491027a537da2b968aaaebf670ae533a4230c40 |
 | fsevent-sys | 4.1.0 | registry+https://github.com/rust-lang/crates.io-index |
@@ -381,7 +381,18 @@ the same lockfiles with release builds.
 | hyper-util | 0.1.17 | registry+https://github.com/rust-lang/crates.io-index |
 | iana-time-zone | 0.1.60 | registry+https://github.com/rust-lang/crates.io-index |
 | iana-time-zone-haiku | 0.1.2 | registry+https://github.com/rust-lang/crates.io-index |
-| idna | 0.5.0 | registry+https://github.com/rust-lang/crates.io-index |
+| icu_collections | 1.5.0 | registry+https://github.com/rust-lang/crates.io-index |
+| icu_locid | 1.5.0 | registry+https://github.com/rust-lang/crates.io-index |
+| icu_locid_transform | 1.5.0 | registry+https://github.com/rust-lang/crates.io-index |
+| icu_locid_transform_data | 1.5.1 | registry+https://github.com/rust-lang/crates.io-index |
+| icu_normalizer | 1.5.0 | registry+https://github.com/rust-lang/crates.io-index |
+| icu_normalizer_data | 1.5.1 | registry+https://github.com/rust-lang/crates.io-index |
+| icu_properties | 1.5.1 | registry+https://github.com/rust-lang/crates.io-index |
+| icu_properties_data | 1.5.1 | registry+https://github.com/rust-lang/crates.io-index |
+| icu_provider | 1.5.0 | registry+https://github.com/rust-lang/crates.io-index |
+| icu_provider_macros | 1.5.0 | registry+https://github.com/rust-lang/crates.io-index |
+| idna | 1.1.0 | registry+https://github.com/rust-lang/crates.io-index |
+| idna_adapter | 1.2.0 | registry+https://github.com/rust-lang/crates.io-index |
 | image | 0.24.9 | registry+https://github.com/rust-lang/crates.io-index |
 | image | 0.25.1 | registry+https://github.com/rust-lang/crates.io-index |
 | impersonate_system | 0.1.0 | git+https://github.com/rustdesk-org/impersonate-system#2f429010a5a10b1fe5eceb553c6672fd53d20167 |
@@ -418,7 +429,7 @@ the same lockfiles with release builds.
 | lebe | 0.5.2 | registry+https://github.com/rust-lang/crates.io-index |
 | libappindicator | 0.9.0 | registry+https://github.com/rust-lang/crates.io-index |
 | libappindicator-sys | 0.9.0 | registry+https://github.com/rust-lang/crates.io-index |
-| libc | 0.2.171 | registry+https://github.com/rust-lang/crates.io-index |
+| libc | 0.2.182 | registry+https://github.com/rust-lang/crates.io-index |
 | libdbus-sys | 0.2.5 | registry+https://github.com/rust-lang/crates.io-index |
 | libgit2-sys | 0.14.2+1.5.1 | registry+https://github.com/rust-lang/crates.io-index |
 | libloading | 0.7.4 | registry+https://github.com/rust-lang/crates.io-index |
@@ -435,10 +446,11 @@ the same lockfiles with release builds.
 | libxdo-sys | 0.11.0 | path |
 | libz-sys | 1.1.18 | registry+https://github.com/rust-lang/crates.io-index |
 | line-wrap | 0.2.0 | registry+https://github.com/rust-lang/crates.io-index |
-| linux-raw-sys | 0.11.0 | registry+https://github.com/rust-lang/crates.io-index |
+| linux-raw-sys | 0.12.1 | registry+https://github.com/rust-lang/crates.io-index |
 | linux-raw-sys | 0.3.8 | registry+https://github.com/rust-lang/crates.io-index |
 | linux-raw-sys | 0.4.14 | registry+https://github.com/rust-lang/crates.io-index |
 | linux-raw-sys | 0.6.5 | registry+https://github.com/rust-lang/crates.io-index |
+| litemap | 0.7.4 | registry+https://github.com/rust-lang/crates.io-index |
 | lock_api | 0.4.12 | registry+https://github.com/rust-lang/crates.io-index |
 | log | 0.4.22 | registry+https://github.com/rust-lang/crates.io-index |
 | lru-slab | 0.1.2 | registry+https://github.com/rust-lang/crates.io-index |
@@ -571,7 +583,7 @@ the same lockfiles with release builds.
 | peeking_take_while | 0.1.2 | registry+https://github.com/rust-lang/crates.io-index |
 | pem | 3.0.6 | registry+https://github.com/rust-lang/crates.io-index |
 | pem-rfc7468 | 0.7.0 | registry+https://github.com/rust-lang/crates.io-index |
-| percent-encoding | 2.3.1 | registry+https://github.com/rust-lang/crates.io-index |
+| percent-encoding | 2.3.2 | registry+https://github.com/rust-lang/crates.io-index |
 | petgraph | 0.6.5 | registry+https://github.com/rust-lang/crates.io-index |
 | phf | 0.11.3 | registry+https://github.com/rust-lang/crates.io-index |
 | phf | 0.7.24 | registry+https://github.com/rust-lang/crates.io-index |
@@ -626,7 +638,7 @@ the same lockfiles with release builds.
 | quinn-proto | 0.11.15 | registry+https://github.com/rust-lang/crates.io-index |
 | quinn-udp | 0.5.14 | registry+https://github.com/rust-lang/crates.io-index |
 | quote | 0.6.13 | registry+https://github.com/rust-lang/crates.io-index |
-| quote | 1.0.36 | registry+https://github.com/rust-lang/crates.io-index |
+| quote | 1.0.47 | registry+https://github.com/rust-lang/crates.io-index |
 | r-efi | 5.2.0 | registry+https://github.com/rust-lang/crates.io-index |
 | radium | 0.7.0 | registry+https://github.com/rust-lang/crates.io-index |
 | rand | 0.6.5 | registry+https://github.com/rust-lang/crates.io-index |
@@ -744,6 +756,7 @@ the same lockfiles with release builds.
 | softbuffer | 0.4.5 | registry+https://github.com/rust-lang/crates.io-index |
 | spin | 0.9.8 | registry+https://github.com/rust-lang/crates.io-index |
 | spki | 0.7.3 | registry+https://github.com/rust-lang/crates.io-index |
+| stable_deref_trait | 1.2.1 | registry+https://github.com/rust-lang/crates.io-index |
 | static_assertions | 1.1.0 | registry+https://github.com/rust-lang/crates.io-index |
 | strength_reduce | 0.2.4 | registry+https://github.com/rust-lang/crates.io-index |
 | strict-num | 0.1.1 | registry+https://github.com/rust-lang/crates.io-index |
@@ -762,8 +775,10 @@ the same lockfiles with release builds.
 | syn | 0.15.44 | registry+https://github.com/rust-lang/crates.io-index |
 | syn | 1.0.109 | registry+https://github.com/rust-lang/crates.io-index |
 | syn | 2.0.98 | registry+https://github.com/rust-lang/crates.io-index |
+| syn | 3.0.14 | registry+https://github.com/rust-lang/crates.io-index |
 | sync_wrapper | 1.0.2 | registry+https://github.com/rust-lang/crates.io-index |
 | synstructure | 0.13.2 | registry+https://github.com/rust-lang/crates.io-index |
+| synstructure | 0.14.0 | registry+https://github.com/rust-lang/crates.io-index |
 | sys-locale | 0.3.1 | registry+https://github.com/rust-lang/crates.io-index |
 | sysinfo | 0.29.10 | git+https://github.com/rustdesk-org/sysinfo?branch=rlim_max#90b1705d909a4902dbbbdea37ee64db17841077d |
 | system-configuration | 0.5.1 | registry+https://github.com/rust-lang/crates.io-index |
@@ -797,6 +812,7 @@ the same lockfiles with release builds.
 | tiny-skia | 0.11.4 | registry+https://github.com/rust-lang/crates.io-index |
 | tiny-skia-path | 0.11.4 | registry+https://github.com/rust-lang/crates.io-index |
 | tiny-xlib | 0.2.4 | registry+https://github.com/rust-lang/crates.io-index |
+| tinystr | 0.7.6 | registry+https://github.com/rust-lang/crates.io-index |
 | tinyvec | 1.6.1 | registry+https://github.com/rust-lang/crates.io-index |
 | tinyvec_macros | 0.1.1 | registry+https://github.com/rust-lang/crates.io-index |
 | tokio | 1.44.2 | registry+https://github.com/rust-lang/crates.io-index |
@@ -843,9 +859,7 @@ the same lockfiles with release builds.
 | unic-common | 0.9.0 | registry+https://github.com/rust-lang/crates.io-index |
 | unic-ucd-bidi | 0.9.0 | registry+https://github.com/rust-lang/crates.io-index |
 | unic-ucd-version | 0.9.0 | registry+https://github.com/rust-lang/crates.io-index |
-| unicode-bidi | 0.3.15 | registry+https://github.com/rust-lang/crates.io-index |
 | unicode-ident | 1.0.12 | registry+https://github.com/rust-lang/crates.io-index |
-| unicode-normalization | 0.1.23 | registry+https://github.com/rust-lang/crates.io-index |
 | unicode-segmentation | 1.11.0 | registry+https://github.com/rust-lang/crates.io-index |
 | unicode-width | 0.1.13 | registry+https://github.com/rust-lang/crates.io-index |
 | unicode-xid | 0.1.0 | registry+https://github.com/rust-lang/crates.io-index |
@@ -855,8 +869,10 @@ the same lockfiles with release builds.
 | url | 2.5.9 | registry+https://github.com/rust-lang/crates.io-index |
 | urlencoding | 2.1.3 | registry+https://github.com/rust-lang/crates.io-index |
 | users | 0.11.0 | registry+https://github.com/rust-lang/crates.io-index |
+| utf16_iter | 1.0.5 | registry+https://github.com/rust-lang/crates.io-index |
 | utf16string | 0.2.0 | registry+https://github.com/rust-lang/crates.io-index |
 | utf8-width | 0.1.7 | registry+https://github.com/rust-lang/crates.io-index |
+| utf8_iter | 1.0.4 | registry+https://github.com/rust-lang/crates.io-index |
 | utf8parse | 0.2.2 | registry+https://github.com/rust-lang/crates.io-index |
 | uuid | 1.16.0 | registry+https://github.com/rust-lang/crates.io-index |
 | v4l | 0.14.0 | registry+https://github.com/rust-lang/crates.io-index |
@@ -994,6 +1010,8 @@ the same lockfiles with release builds.
 | wit-bindgen-rt | 0.39.0 | registry+https://github.com/rust-lang/crates.io-index |
 | wl-clipboard-rs | 0.9.3 | registry+https://github.com/rust-lang/crates.io-index |
 | wol-rs | 1.0.1 | registry+https://github.com/rust-lang/crates.io-index |
+| write16 | 1.0.0 | registry+https://github.com/rust-lang/crates.io-index |
+| writeable | 0.5.5 | registry+https://github.com/rust-lang/crates.io-index |
 | wyz | 0.5.1 | registry+https://github.com/rust-lang/crates.io-index |
 | x11 | 2.19.0 | git+https://github.com/bjornsnoen/x11-rs#c2e9bfaa7b196938f8700245564d8ac5d447786a |
 | x11 | 2.21.0 | registry+https://github.com/rust-lang/crates.io-index |
@@ -1013,6 +1031,8 @@ the same lockfiles with release builds.
 | xkeysym | 0.2.1 | registry+https://github.com/rust-lang/crates.io-index |
 | xxhash-rust | 0.8.18 | registry+https://github.com/rust-lang/crates.io-index |
 | yasna | 0.5.2 | registry+https://github.com/rust-lang/crates.io-index |
+| yoke | 0.7.5 | registry+https://github.com/rust-lang/crates.io-index |
+| yoke-derive | 0.7.5 | registry+https://github.com/rust-lang/crates.io-index |
 | zbus | 3.15.2 | registry+https://github.com/rust-lang/crates.io-index |
 | zbus_macros | 3.15.2 | registry+https://github.com/rust-lang/crates.io-index |
 | zbus_names | 2.6.1 | registry+https://github.com/rust-lang/crates.io-index |
@@ -1020,8 +1040,12 @@ the same lockfiles with release builds.
 | zerocopy | 0.8.26 | registry+https://github.com/rust-lang/crates.io-index |
 | zerocopy-derive | 0.7.34 | registry+https://github.com/rust-lang/crates.io-index |
 | zerocopy-derive | 0.8.26 | registry+https://github.com/rust-lang/crates.io-index |
+| zerofrom | 0.1.8 | registry+https://github.com/rust-lang/crates.io-index |
+| zerofrom-derive | 0.1.8 | registry+https://github.com/rust-lang/crates.io-index |
 | zeroize | 1.8.1 | registry+https://github.com/rust-lang/crates.io-index |
 | zeroize_derive | 1.4.2 | registry+https://github.com/rust-lang/crates.io-index |
+| zerovec | 0.10.4 | registry+https://github.com/rust-lang/crates.io-index |
+| zerovec-derive | 0.10.4 | registry+https://github.com/rust-lang/crates.io-index |
 | zstd | 0.13.1 | registry+https://github.com/rust-lang/crates.io-index |
 | zstd-safe | 7.4.2 | registry+https://github.com/rust-lang/crates.io-index |
 | zstd-sys | 2.2.0+zstd.1.6.0 | registry+https://github.com/rust-lang/crates.io-index |
